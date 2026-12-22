@@ -9,10 +9,12 @@ Built with a clean corporate design system (**Dark Navy** header, **Royal Blue `
 ## 🖼️ Dashboard Preview
 
 ### Page 1: Executive Overview
-![Executive Overview](Screenshot%20(40).png)
+<img width="1440" height="810" alt="Photo 1" src="https://github.com/user-attachments/assets/3ed1bc32-82e6-4225-9ee5-b280468c2d22" />
+
 
 ### Page 2: Client & Regional Deep Dive
-![Client & Regional Deep Dive](Screenshot%20(42).png)
+<img width="1440" height="818" alt="Photo 2" src="https://github.com/user-attachments/assets/f1707834-ad96-4b62-b3db-2f8a541f0997" />
+
 
 ---
 
